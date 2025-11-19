@@ -1,0 +1,11 @@
+{
+    "Message": "This app blocked by developer! Contact: Fixbuild!",
+    "app.fixbuild.vpncore.apXtech": {
+        "isDestroy": false,
+        "isCheck": true,
+        "cBlockApi": "e4t8DGCnTUUkpmNQGxLCUSzNviyQQ1Z9IBlkKK14mNivXEJOoA0QVj/DNGp2LDd4",
+        "cBlockGet": "TLlQqoQPcp2BemsBtzNpFbejppcK6YfeLn1S4a3SznrNYrUGTkTBmA3YKqrM/r8DL0oMUQ7lXCIkYHTLmkeIUg==",
+        "cBlockPost": "NGm7N0VkOnfHIzKywsxL9CfctNb+zR16NpiPMVOKcXok2F1f/WufNg==",
+        "cBlockNotice": "Qa/CT+p06TJjk+hUyK6/SqIiz1TQVvE6fV2dqQAQResHIZo1ngY2hG/MHmVrfamvTEKSHa8p5/ryhd+9N5XCNILrwcOUFLa/Z2wJvVlTD97R+esI2ivA9SF6zuQe2jzCYDVV9EFlyzo="
+    }
+}
